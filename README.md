@@ -6,7 +6,7 @@
 ## 🛠 사용 기술 및 환경
 *   **Language:** C (Arduino), Python
 *   **Protocol:** CoAP (Constrained Application Protocol)
-*   **Hardware:** ESP32 / Arduino (실습 환경에 맞게 수정)
+*   **Hardware:** Raspberry Pi
 
 ---
 
@@ -21,8 +21,3 @@
 *   [📄 실습 결과 리포트 (PDF)](./11주차.pdf)
 *   [📝 상세 분석 문서 (Docx)](./11_1202_CoAP.pdf)
 
----
-
-## ✍️ 배운 점 (Troubleshooting)
-*   기존 HTTP 대비 CoAP가 왜 IoT 환경에서 유리한지 데이터 크기를 통해 확인했음.
-*   (여기에 실습 중 겪었던 어려움이나 해결 과정을 적으면 아주 좋습니다!)
