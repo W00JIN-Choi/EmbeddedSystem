@@ -29,15 +29,7 @@
 
 ---
 
-## 4. 시연 영상 (Demo Video)
-
-> GitHub 웹 편집창(Edit `README.md`)에서 10MB 이하 `.mp4` 시연 영상을 아래에 드래그 앤 드롭하면 바로 재생됩니다.
-
-*(여기에 스마트 커튼 동작 `.mp4` 드래그 앤 드롭)*
-
----
-
-## 5. 폴더 구조
+## 4. 폴더 구조
 
 ```text
 .
@@ -49,7 +41,7 @@
 
 ---
 
-## 6. 사용 기술
+## 5. 사용 기술
 
 - **Hardware**: Raspberry Pi, GY-30(BH1750), SG90 Servo Motor, I2C 16×2 LCD
 - **Protocol & Interface**: CoAP (GET / PUT / Observe), I2C, SoftPWM
